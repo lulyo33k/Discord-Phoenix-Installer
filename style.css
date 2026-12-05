@@ -1,0 +1,48 @@
+:root{
+  --paper:#f4eee2; --paper2:#e9e1d0; --ink:#1b1814; --dim:#5f574b; --fire:#ff5a1f;
+  --head:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{--paper:#17140f; --paper2:#241f18; --ink:#f1eadc; --dim:#a89f8e}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.65 var(--body)}
+.page{max-width:720px;margin:0 auto;padding:28px 22px 60px}
+
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:2px solid var(--ink);font-size:15px}
+.logo{display:flex;align-items:center;gap:8px;font:800 17px var(--head);text-decoration:none}
+.logo svg{fill:var(--fire);stroke:var(--ink);stroke-width:1.2}
+header a:last-child{color:var(--ink)}
+
+h1{font:800 clamp(38px,8vw,60px)/1.04 var(--head);letter-spacing:-.02em;margin:56px 0 18px}
+.intro{font-size:21px;margin:0 0 34px;max-width:560px}
+
+.btn{display:inline-block;padding:15px 24px;background:var(--fire);color:#1b1814;border:2px solid var(--ink);font:700 18px var(--body);text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+.small{font-size:15px;color:var(--dim);margin:8px 0}
+
+.note{margin:40px 0 0;padding:16px 20px;background:var(--paper2);border-left:6px solid var(--fire);font-size:16px}
+.note b{display:block;margin-bottom:4px}
+
+h2{font:800 26px var(--head);margin:56px 0 14px;letter-spacing:-.01em}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--fire)}
+a:hover{background:var(--fire);color:#1b1814}
+ol{padding-left:24px}
+li{margin-bottom:12px;padding-left:6px}
+li::marker{font-weight:700;color:var(--fire)}
+code{font:500 .86em ui-monospace,Consolas,monospace;background:var(--paper2);padding:2px 6px}
+
+dl{margin:0;border-top:2px solid var(--ink)}
+dt{font-weight:700;padding-top:14px}
+dd{margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--paper2);color:var(--dim)}
+dd code{color:var(--ink)}
+
+details{border-top:2px solid var(--ink);padding:14px 0}
+details:last-of-type{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:var(--dim)}
+
+footer{margin-top:64px;font-size:14px;color:var(--dim)}
+@media(max-width:480px){.btn{display:block;text-align:center;font-size:16px}}

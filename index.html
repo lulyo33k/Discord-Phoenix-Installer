@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discord Phoenix Installer</title>
+<meta name="description" content="Un installateur Windows pour Discord Phoenix.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff5a1f' d='M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<header>
+  <a class="logo" href="#">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg>
+    Discord Phoenix Installer
+  </a>
+  <a href="https://github.com/lulyo33k/Discord-Phoenix-Installer">GitHub</a>
+</header>
+
+<main>
+  <h1>Un installateur pour Discord Phoenix.</h1>
+  <p class="intro">Tu télécharges le .exe, tu lui donnes ton ZIP, et il fait le reste : installation, raccourcis, lancement.</p>
+
+  <p>
+    <a class="btn" href="https://github.com/lulyo33k/Discord-Phoenix-Installer/releases/download/installeur-phoenix/DiscordPhoenixInstaller.exe">Télécharger DiscordPhoenixInstaller.exe</a>
+  </p>
+  <p class="small">Windows 10 / 11, 64 bits. Pas besoin d'installer .NET, pas besoin d'être administrateur.</p>
+  <p class="small" id="osWarn" hidden><b>Attention :</b> ça ne marche que sous Windows.</p>
+
+  <aside class="note">
+    <b>Windows va sûrement te faire peur.</b>
+    Le fichier n'est pas signé numériquement (les certificats coûtent cher), donc SmartScreen affiche « Windows a protégé votre ordinateur ». Clique sur <i>Informations complémentaires</i>, puis <i>Exécuter quand même</i>. Le code est public sur GitHub si tu veux vérifier.
+  </aside>
+
+  <h2>Comment faire</h2>
+  <ol>
+    <li>Va sur le <a href="https://discord-phoenix-patcher.vendicated.workers.dev/">Phoenix Patcher</a>, choisis <i>Desktop</i>, <i>Windows</i>, <i>x64</i>, puis clique sur « Build patched desktop ZIP ».</li>
+    <li>Lance l'installateur et clique sur « Choisir un ZIP… ». Prends le fichier que tu viens de télécharger.</li>
+    <li>Clique sur « Installer ». Discord Phoenix se lance tout seul à la fin.</li>
+  </ol>
+
+  <h2>Ce qu'il fait exactement</h2>
+  <dl>
+    <dt>Installe dans</dt>
+    <dd><code>%LOCALAPPDATA%\Programs\Discord Phoenix</code></dd>
+    <dt>Raccourcis</dt>
+    <dd>Menu Démarrer, et Bureau si tu coches la case.</dd>
+    <dt>Si c'était déjà installé</dt>
+    <dd>Il ferme Phoenix, remplace les fichiers, et ne touche pas aux autres fichiers du dossier.</dd>
+    <dt>Vérifications</dt>
+    <dd>Il refuse les ZIP aux chemins douteux et contrôle que <code>DiscordDevelopment.exe</code> est bien dedans.</dd>
+    <dt>Ce qu'il ne fait pas</dt>
+    <dd>Il ne demande jamais ton compte Discord, ne touche pas aux fichiers système et n'installe rien d'autre.</dd>
+  </dl>
+
+  <h2>Questions</h2>
+  <details><summary>Le ZIP, je le prends où ?</summary>
+    <p>Sur le Phoenix Patcher, lien dans l'étape 1. Le ZIP est fabriqué à la demande, donc l'installateur ne peut pas le télécharger tout seul : c'est toi qui le choisis.</p></details>
+  <details><summary>Ça marche sur Mac ou Linux ?</summary>
+    <p>Non, uniquement Windows 10 et 11 en 64 bits.</p></details>
+  <details><summary>Ça plante, que faire ?</summary>
+    <p>Ferme Discord Phoenix puis réessaie. Si le message d'erreur reste, ouvre un ticket sur <a href="https://github.com/lulyo33k/Discord-Phoenix-Installer/issues">GitHub</a> en le recopiant.</p></details>
+</main>
+
+<footer>
+  <p>Fait par lulyo33k. Projet de la communauté, pas affilié à Discord Inc. « Discord » est une marque de Discord Inc.</p>
+</footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
